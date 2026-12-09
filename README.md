@@ -1,4 +1,4 @@
-# PE Plugin
+# Private Equity Portfolio
 
 **By Anthropic**
 
