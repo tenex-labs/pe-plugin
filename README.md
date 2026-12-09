@@ -1,6 +1,6 @@
 # PE Plugin
 
-**By Tenex**
+**By Anthropic**
 
 Skills for the finance, sales and CS work at a private-equity-backed portfolio
 company. The multi-entity close, variance commentary, the board pack and the
@@ -34,11 +34,7 @@ afterwards, and ends with a reminder to connect the folder next time.
 
 ## Getting started
 
-1. **Install the plugin.** Add `pe-plugin.plugin` from this repository to
-   Claude. It is the same plugin for every portco. In Cowork, connect a folder
-   to the task (your finance folder is fine): your setup is saved there.
-
-2. **Say "set us up".** `onboard-portco` tests which systems are reachable,
+1. **Say "set us up".** `onboard-portco` tests which systems are reachable,
    loads the fund's setup file and the sector defaults before asking anything,
    then asks only for what is left: entities, fiscal and close calendars, the
    credit agreement, add-backs, definitions, the approved close policies
@@ -49,14 +45,14 @@ afterwards, and ends with a reminder to connect the folder next time.
    request, and lists the gaps that affect the workflows you chose, each with
    what it limits.
 
-3. **Approve the card.** Onboarding saves the setup in your folder (a
+2. **Approve the card.** Onboarding saves the setup in your folder (a
    hidden `.pe-plugin/` folder inside the connected folder in Cowork) and,
    unless you answer "yes, folder only", on your private setup page. Any
    new task finds it on the page, or in the same folder, so teammates working
    from a shared folder or a shared page get the same setup. Nothing about the person who ran
    setup is saved in it.
 
-4. **From then on, describe what you need.**
+3. **From then on, describe what you need.**
 
 **Changing the config.** Saying "we added an entity", "the credit agreement
 was amended" or "refresh the config" reruns onboarding for those fields and
@@ -213,4 +209,5 @@ when you pick it up in a later session.
 | `shared/` | Rules every skill follows, including where files live (`shared/state-location.md`), and the shared scripts (`shared/scripts/`) |
 | `.claude-plugin/` | The plugin manifest and the marketplace entry |
 | `.mcp.json` | The connectors the plugin declares: Microsoft 365, Salesforce and Gong |
+| `LICENSE` | Apache License 2.0 |
 | `pe-plugin.plugin` | The installable bundle: everything above, zipped. The same file for every portco; no company setup ships in it |
