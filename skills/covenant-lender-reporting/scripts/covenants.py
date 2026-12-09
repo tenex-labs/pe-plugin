@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """covenant-lender-reporting: bank EBITDA, the covenants and the certificate gate.
 
 Standard library only (Python 3.9+). Reads one JSON spec (--spec) and prints

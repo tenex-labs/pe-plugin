@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """close-manager: the close figures, computed the same way every run.
 
 Standard library only (Python 3.9+). Reads the config, the close tracker

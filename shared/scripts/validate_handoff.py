@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """validate_handoff: check a saved payload against its contract's gates.
 
 Standard library only (uses PyYAML when it is importable, otherwise a small

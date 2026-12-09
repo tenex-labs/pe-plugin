@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """pe_common: the shared helpers every PE plugin script uses.
 
 Standard library only, Python 3.9+. Import from a skill script with:

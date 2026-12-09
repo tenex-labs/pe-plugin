@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """billing_setup: save the approved billing setup with its approval digests,
 and check a saved one before it is used.
 

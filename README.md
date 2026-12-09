@@ -2,6 +2,8 @@
 
 **By Anthropic**
 
+_Not maintained and not accepting contributions._
+
 Skills for the finance, sales and CS work at a private-equity-backed portfolio
 company. The multi-entity close, variance commentary, the board pack and the
 fund's KPI requests, covenant and lender reporting, revenue leakage, AR
@@ -207,7 +209,6 @@ when you pick it up in a later session.
 |---|---|
 | `skills/` | The 13 shipped skills. Each has a `SKILL.md`, its `reference/` files and, where figures are computed, `scripts/` |
 | `shared/` | Rules every skill follows, including where files live (`shared/state-location.md`), and the shared scripts (`shared/scripts/`) |
-| `.claude-plugin/` | The plugin manifest and the marketplace entry |
+| `.claude-plugin/` | The plugin manifest |
 | `.mcp.json` | The connectors the plugin declares: Microsoft 365, Salesforce and Gong |
 | `LICENSE` | Apache License 2.0 |
-| `pe-plugin.plugin` | The installable bundle: everything above, zipped. The same file for every portco; no company setup ships in it |
