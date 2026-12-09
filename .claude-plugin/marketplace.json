@@ -1,7 +1,7 @@
 {
   "name": "tenex-pe-plugin",
   "owner": {
-    "name": "Tenex"
+    "name": "Anthropic"
   },
   "description": "PE Plugin: finance, sales and customer success skills for private-equity-backed portfolio companies.",
   "plugins": [

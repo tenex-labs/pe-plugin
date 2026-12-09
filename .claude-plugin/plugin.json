@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Finance, sales and customer success workflows for private-equity-backed portfolio companies: the month-end close and consolidation, variance commentary, board packs and fund KPI reporting, covenant and lender reporting, revenue leakage, collections, billing checks, customer health, deal coaching and RFPs. Works with your connected systems or scheduled file exports. Every output is a draft you review. Say \"set us up\" to start.",
   "author": {
-    "name": "Tenex"
+    "name": "Anthropic"
   },
   "keywords": [
     "private-equity",
@@ -18,5 +18,6 @@
     "revenue",
     "customer-success",
     "sales-coaching"
-  ]
+  ],
+  "license": "Apache-2.0"
 }
