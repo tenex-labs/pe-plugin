@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """ar-collections triage: holds, disputes, escalation, contact checks and the
 per-currency priority list, computed the same way every run.
 
@@ -453,11 +455,11 @@ def _selftest():
                                        {"step": "escalation", "day_past_due": 30}, {"step": "final", "day_past_due": 60}],
                    "collections_policy": {"dispute_review_days": 5}},
         "accounts": [
-            {"account_id": "A", "name": "Alpha", "owner": "Kim", "erp_contact": "ap@alpha.com", "crm_contact": "ap@alpha.com"},
-            {"account_id": "B", "name": "Beta", "owner": "Lee", "erp_contact": "ap@beta.com", "crm_contact": "fin@beta.com"},
-            {"account_id": "C", "name": "Gamma", "owner": "Kim", "erp_contact": "ap@gamma.com"},
-            {"account_id": "E", "name": "Epsilon", "erp_contact": "ap@eps.com"},
-            {"account_id": "F", "name": "Phi", "owner": "Ro", "erp_contact": "ap@phi.com"},
+            {"account_id": "A", "name": "Alpha", "owner": "Kim", "erp_contact": "ap@alpha.example.com", "crm_contact": "ap@alpha.example.com"},
+            {"account_id": "B", "name": "Beta", "owner": "Lee", "erp_contact": "ap@beta.example.com", "crm_contact": "fin@beta.example.com"},
+            {"account_id": "C", "name": "Gamma", "owner": "Kim", "erp_contact": "ap@gamma.example.com"},
+            {"account_id": "E", "name": "Epsilon", "erp_contact": "ap@eps.example.com"},
+            {"account_id": "F", "name": "Phi", "owner": "Ro", "erp_contact": "ap@phi.example.com"},
         ],
         "invoices": [
             {"invoice_id": "A1", "account_id": "A", "entity": "US", "currency": "USD", "due_date": "2026-09-01", "amount_open": "1000"},
@@ -472,13 +474,13 @@ def _selftest():
             {"type": "promise_to_pay", "account_id": "A", "invoice_ids": ["A1"], "date": "2026-11-01", "promise_date": "2026-11-07", "amount": "1000"},
             {"type": "promise_to_pay", "account_id": "B", "invoice_ids": ["B1"], "date": "2026-10-20", "promise_date": "2026-10-30", "amount": "500"},
             {"type": "dispute", "account_id": "C", "invoice_ids": ["C1"], "date": "2026-10-25", "reason": "wrong quantity"},
-            {"type": "contact_change", "account_id": "E", "date": "2026-11-02", "new_contact": "pay@eps.com"},
+            {"type": "contact_change", "account_id": "E", "date": "2026-11-02", "new_contact": "pay@eps.example.com"},
         ],
         "sent_history": [
             {"account_id": "B", "step": "reminder", "status": "sent", "date": "2026-10-02"},
             {"account_id": "E", "step": "reminder", "status": "drafted", "date": "2026-10-16"},
             {"account_id": "F", "step": "reminder", "status": "delivered", "date": "2026-09-21"},
-            {"account_id": "F", "step": "firm", "status": "bounced", "date": "2026-10-05", "contact": "old@phi.com"},
+            {"account_id": "F", "step": "firm", "status": "bounced", "date": "2026-10-05", "contact": "old@phi.example.com"},
         ],
         "tracker": [{"run_date": "2026-10-30", "account_id": "C", "dunning_step_sent": "",
                      "accepted_exceptions": [{"invoice_ids": ["C2"], "accepted_by": "CFO", "accepted_on": "2026-10-28",

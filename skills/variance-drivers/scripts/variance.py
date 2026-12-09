@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """variance-drivers: the figures, computed the same way every run.
 
 Standard library only. Reads the actuals / budget / prior-year export at GL
