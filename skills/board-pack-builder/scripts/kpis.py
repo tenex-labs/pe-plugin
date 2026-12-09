@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """board-pack-builder, sponsor-reporting mode: the fund's KPIs, computed the same way every run.
 
 Standard library only (Python 3.9+). Reads the fund's KPI template (with its

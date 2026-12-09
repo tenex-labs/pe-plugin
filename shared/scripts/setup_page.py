@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """The setup page: the company setup kept as a private page in the user's
 Claude account, so a new task finds it with no folder connected. See
 shared/state-location.md ("The setup page").

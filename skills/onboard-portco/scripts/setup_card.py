@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """onboard-portco: the setup card and the config file, from one set of values.
 
 Standard library only (Python 3.9+). The approval turn shows the setup card;

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Anthropic, PBC
+# SPDX-License-Identifier: Apache-2.0
 """deal-coach: talk ratio and rep question count, computed the same way every run.
 
 Standard library only. Reads one call transcript (a Zoom VTT, or a Zoom text
